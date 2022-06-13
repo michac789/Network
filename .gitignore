@@ -1,3 +1,5 @@
 project4/__pycache__
 network/__pycache__
 network/migrations/__pycache__
+config.bat
+node_modules
